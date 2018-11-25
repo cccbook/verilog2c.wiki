@@ -8,6 +8,7 @@
 * [算術單元](arithmatics)
 * [記憶單元](memory)
 * [組合語言](assembly)
+* [RISC V 處理器](riscv)
 * [計算機結構](computer)
 
 ## 軟體設計
